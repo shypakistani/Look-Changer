@@ -1,4 +1,4 @@
-# Look-Changer (RIZERxOUTFIT-CHANGER-WEB)
+# Look-Changer (PakTcpBots-Look-Changer-WEB)
 
 An AI-powered web application built with Python and Flask that enables dynamic outfit and look modifications. The project is structured and optimized for serverless deployment on the Vercel platform.
 
